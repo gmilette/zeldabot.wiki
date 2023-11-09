@@ -1,5 +1,5 @@
 More information
 
-[status
+[status status]
 
-[links]
+[links links]
